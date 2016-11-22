@@ -1,4 +1,7 @@
 The Instant-OSCOAP is made to be familiar to users of Instant-Contiki.
 For those that are not familiar with Instant-Contiki a great guide can be found [here](http://www.contiki-os.org/start.html).
 
-Download the VMWare virtual-machine image from *placeholder*.  
+Download the VMWare virtual-machine image from *placeholder*.  The image is using Ubuntu 16.04LTS, the username to use is "user" and the password is "user". Contiki can be found in /home/user/contiki-oscoap. In /home/user/contiki-oscoap/examples/oscoap-cooja is an example application, it is the example er-rest-example modified to run OSCOAP.
+
+To get a Cooja simulation running OSCOAP, first start Cooja. Then open the simulation file /home/user/contiki-oscoap/examples/oscoap-cooja/server-client-oscoap-z1.csc, navigate to /contiki-oscoap/examples/ipv6/rpl-border-router and type in the terminal "make connect-router-cooja" this will start the RPL-border-router. Without this step the client and the server will not be able to communicate.
+When the RPL-Border-Router is running, go to Cooja, find the simulation control and hit "Start", the client will periodicaly send requests to the server. The output of the nodes can be seen. You can also select "Tools" from the top menue-bar and then "Radio messages" to view the contents of each radio message.
